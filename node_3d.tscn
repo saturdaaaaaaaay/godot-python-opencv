@@ -1,4 +1,4 @@
-[gd_scene load_steps=6 format=3 uid="uid://b3kkua0gxwpcd"]
+[gd_scene format=3 uid="uid://b3kkua0gxwpcd"]
 
 [ext_resource type="Script" path="res://texture_rect.gd" id="1_2oqjj"]
 [ext_resource type="PackedScene" uid="uid://pcn0s8pdat1f" path="res://assets/galaticlake/godotplushie/godou.blend" id="3_kse0i"]

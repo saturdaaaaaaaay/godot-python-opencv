@@ -5,7 +5,6 @@ a = Analysis(
     ['webcam_server.py'],
     pathex=[],
     binaries=[],
-    datas=[('venv/Lib/site-packages/cv2/data/haarcascade_frontalface_default.xml', 'cv2/data')],
     hiddenimports=[],
     hookspath=[],
     hooksconfig={},
